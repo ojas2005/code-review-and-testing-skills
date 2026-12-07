@@ -1,0 +1,181 @@
+{
+  "asOf": "2026-12-07",
+  "note": "Original files, verified against upstream Git blob SHA-1",
+  "files": [
+    {
+      "archivePath": "anthropics/skills/skills/webapp-testing/LICENSE.txt",
+      "repository": "anthropics/skills",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/LICENSE.txt",
+      "gitBlobSha1": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+    },
+    {
+      "archivePath": "anthropics/skills/skills/webapp-testing/SKILL.md",
+      "repository": "anthropics/skills",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/SKILL.md",
+      "gitBlobSha1": "4726215301db64a0cc4d41fc3219c61f37a30f4a"
+    },
+    {
+      "archivePath": "anthropics/skills/skills/webapp-testing/examples/console_logging.py",
+      "repository": "anthropics/skills",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/examples/console_logging.py",
+      "gitBlobSha1": "9329b5e232ed53d944bfe95e750070117d31b9ab"
+    },
+    {
+      "archivePath": "anthropics/skills/skills/webapp-testing/examples/element_discovery.py",
+      "repository": "anthropics/skills",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/examples/element_discovery.py",
+      "gitBlobSha1": "917ba72f52421a1b324f93ae8e38af72010a87b9"
+    },
+    {
+      "archivePath": "anthropics/skills/skills/webapp-testing/examples/static_html_automation.py",
+      "repository": "anthropics/skills",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/examples/static_html_automation.py",
+      "gitBlobSha1": "90bbedcc08cdb345c74fb938ebad02c0baf56603"
+    },
+    {
+      "archivePath": "anthropics/skills/skills/webapp-testing/scripts/with_server.py",
+      "repository": "anthropics/skills",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/scripts/with_server.py",
+      "gitBlobSha1": "431f2eba16b268b7f3e2ae4daae9db41c0289b6d"
+    },
+    {
+      "archivePath": "addyosmani/agent-skills/LICENSE",
+      "repository": "addyosmani/agent-skills",
+      "ref": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/LICENSE",
+      "gitBlobSha1": "d67778ada6b9cda6227e9130da182c13e73c8b2e"
+    },
+    {
+      "archivePath": "addyosmani/agent-skills/skills/code-review-and-quality/SKILL.md",
+      "repository": "addyosmani/agent-skills",
+      "ref": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-review-and-quality/SKILL.md",
+      "gitBlobSha1": "24607e441094e345150cdf714bc86c11f928d987"
+    },
+    {
+      "archivePath": "addyosmani/agent-skills/skills/code-review-and-quality/references/shared/agent-first-clis.md",
+      "repository": "addyosmani/agent-skills",
+      "ref": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-review-and-quality/references/shared/agent-first-clis.md",
+      "gitBlobSha1": "b10dcb010c66f22d8db94e13e5189ca460c2cee0"
+    },
+    {
+      "archivePath": "addyosmani/agent-skills/skills/code-review-and-quality/references/shared/performance-checklist.md",
+      "repository": "addyosmani/agent-skills",
+      "ref": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-review-and-quality/references/shared/performance-checklist.md",
+      "gitBlobSha1": "81f754909440211c3a925a770abccf2da6d1d0fc"
+    },
+    {
+      "archivePath": "addyosmani/agent-skills/skills/code-review-and-quality/references/shared/security-checklist.md",
+      "repository": "addyosmani/agent-skills",
+      "ref": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-review-and-quality/references/shared/security-checklist.md",
+      "gitBlobSha1": "dbad3cc327ae035b64c762560ff779fae226ae48"
+    },
+    {
+      "archivePath": "addyosmani/agent-skills/skills/test-driven-development/SKILL.md",
+      "repository": "addyosmani/agent-skills",
+      "ref": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/test-driven-development/SKILL.md",
+      "gitBlobSha1": "aa28050a4533a06fdd02e50102649705878e0b24"
+    },
+    {
+      "archivePath": "addyosmani/agent-skills/skills/test-driven-development/references/shared/testing-patterns.md",
+      "repository": "addyosmani/agent-skills",
+      "ref": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/test-driven-development/references/shared/testing-patterns.md",
+      "gitBlobSha1": "86abe519a60566535ec2b3092bf6a04a0f6722f7"
+    },
+    {
+      "archivePath": "obra/superpowers/LICENSE",
+      "repository": "obra/superpowers",
+      "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE",
+      "gitBlobSha1": "abf0390320aa14406af7a520b9b0739fdda9bf08"
+    },
+    {
+      "archivePath": "obra/superpowers/skills/requesting-code-review/SKILL.md",
+      "repository": "obra/superpowers",
+      "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/requesting-code-review/SKILL.md",
+      "gitBlobSha1": "68d338a58ecdd8b77bfbb519b781ef223dbbb842"
+    },
+    {
+      "archivePath": "obra/superpowers/skills/requesting-code-review/code-reviewer.md",
+      "repository": "obra/superpowers",
+      "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/requesting-code-review/code-reviewer.md",
+      "gitBlobSha1": "6d358b5d7d450c83cacbe450b7dbd4e673b694ad"
+    },
+    {
+      "archivePath": "obra/superpowers/skills/test-driven-development/SKILL.md",
+      "repository": "obra/superpowers",
+      "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development/SKILL.md",
+      "gitBlobSha1": "46838cc9e893c06259e3bdad0fc2425b36242f15"
+    },
+    {
+      "archivePath": "obra/superpowers/skills/test-driven-development/writing-good-tests.md",
+      "repository": "obra/superpowers",
+      "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development/writing-good-tests.md",
+      "gitBlobSha1": "d3c4482fd30b4f9084bb61545fe73939a7502c28"
+    },
+    {
+      "archivePath": "mattpocock/skills/LICENSE",
+      "repository": "mattpocock/skills",
+      "ref": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/LICENSE",
+      "gitBlobSha1": "f1dd2c09108dde1a5f56097cee8461b3ea834499"
+    },
+    {
+      "archivePath": "mattpocock/skills/skills/engineering/code-review/SKILL.md",
+      "repository": "mattpocock/skills",
+      "ref": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/code-review/SKILL.md",
+      "gitBlobSha1": "6a5906e2d1592602aee7f72e4d36f9f52e5ad6d0"
+    },
+    {
+      "archivePath": "mattpocock/skills/skills/engineering/code-review/agents/openai.yaml",
+      "repository": "mattpocock/skills",
+      "ref": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/code-review/agents/openai.yaml",
+      "gitBlobSha1": "9076774ba327f49068db9273feceda03bfe940fa"
+    },
+    {
+      "archivePath": "mattpocock/skills/skills/engineering/tdd/SKILL.md",
+      "repository": "mattpocock/skills",
+      "ref": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/tdd/SKILL.md",
+      "gitBlobSha1": "01eadaa34e7c9a63a67d6dc3cce1cc81b0e49985"
+    },
+    {
+      "archivePath": "mattpocock/skills/skills/engineering/tdd/agents/openai.yaml",
+      "repository": "mattpocock/skills",
+      "ref": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/tdd/agents/openai.yaml",
+      "gitBlobSha1": "651b838a7663e027b1b8884491e867f26bb9a021"
+    },
+    {
+      "archivePath": "mattpocock/skills/skills/engineering/tdd/mocking.md",
+      "repository": "mattpocock/skills",
+      "ref": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/tdd/mocking.md",
+      "gitBlobSha1": "71cbfee674d93244ce81d1830b930ca9a69200bd"
+    },
+    {
+      "archivePath": "mattpocock/skills/skills/engineering/tdd/tests.md",
+      "repository": "mattpocock/skills",
+      "ref": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/tdd/tests.md",
+      "gitBlobSha1": "7ab86479f925a1f9e8ba680af33cb3b12e015381"
+    }
+  ]
+}
